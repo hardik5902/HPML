@@ -2,7 +2,7 @@
   "meta": {
     "assignment": "hw3-cuda",
     "mode": "gpu",
-    "generated_at": "2026-11-20T21:28:05.701706+00:00",
+    "generated_at": "2026-11-20T22:11:49.724151+00:00",
     "grader_version": "1.0",
     "host": {
       "hostname": "ed77f9c78c0f",
@@ -24,7 +24,7 @@
           "program": "vecadd00",
           "N": 122880,
           "values_per_thread": 1,
-          "time_ms": 0.102,
+          "time_ms": 0.138,
           "correct": 1,
           "returncode": 0
         },
@@ -32,7 +32,7 @@
           "program": "vecadd00",
           "N": 6144000,
           "values_per_thread": 50,
-          "time_ms": 9.179,
+          "time_ms": 9.109,
           "correct": 1,
           "returncode": 0
         }
@@ -47,7 +47,7 @@
           "program": "vecadd01",
           "N": 122880,
           "values_per_thread": 1,
-          "time_ms": 0.12,
+          "time_ms": 0.093,
           "correct": 1,
           "returncode": 0
         },
@@ -55,7 +55,7 @@
           "program": "vecadd01",
           "N": 6144000,
           "values_per_thread": 50,
-          "time_ms": 0.412,
+          "time_ms": 0.409,
           "correct": 1,
           "returncode": 0
         }
@@ -70,7 +70,7 @@
           "program": "matmult00",
           "size": 256,
           "footprint": 16,
-          "time_ms": 0.168,
+          "time_ms": 0.141,
           "correct": 1,
           "max_abs_err": 0,
           "returncode": 0
@@ -79,7 +79,7 @@
           "program": "matmult00",
           "size": 1024,
           "footprint": 16,
-          "time_ms": 2.55,
+          "time_ms": 2.34,
           "correct": 1,
           "max_abs_err": 0,
           "returncode": 0
@@ -95,7 +95,7 @@
           "program": "matmult01",
           "size": 256,
           "footprint": 32,
-          "time_ms": 0.156,
+          "time_ms": 0.159,
           "correct": 1,
           "max_abs_err": 0,
           "returncode": 0
@@ -104,15 +104,15 @@
           "program": "matmult01",
           "size": 1024,
           "footprint": 32,
-          "time_ms": 2.044,
+          "time_ms": 1.888,
           "correct": 1,
           "max_abs_err": 0,
           "returncode": 0
         }
       ]
     },
-    "coalescing_speedup": 22.279126213592235,
-    "tiling_speedup": 1.2475538160469666
+    "coalescing_speedup": 22.271393643031786,
+    "tiling_speedup": 1.2394067796610169
   },
   "part_b": {
     "q1_cpu": {
@@ -124,7 +124,7 @@
           "program": "q1_cpu",
           "K": 1,
           "n": 1000000,
-          "time_ms": 3.178,
+          "time_ms": 3.163,
           "checksum": 3000000.0,
           "correct": 1,
           "returncode": 0
@@ -141,7 +141,7 @@
           "scenario": 1,
           "K": 1,
           "n": 1000000,
-          "time_ms": 3041.338,
+          "time_ms": 3372.308,
           "checksum": 3000000.0,
           "correct": 1,
           "returncode": 0
@@ -151,7 +151,7 @@
           "scenario": 2,
           "K": 1,
           "n": 1000000,
-          "time_ms": 11.291,
+          "time_ms": 11.342,
           "checksum": 3000000.0,
           "correct": 1,
           "returncode": 0
@@ -161,7 +161,7 @@
           "scenario": 3,
           "K": 1,
           "n": 1000000,
-          "time_ms": 0.056,
+          "time_ms": 0.059,
           "checksum": 3000000.0,
           "correct": 1,
           "returncode": 0
@@ -178,7 +178,7 @@
           "scenario": 1,
           "K": 1,
           "n": 1000000,
-          "time_ms": 2960.48,
+          "time_ms": 2930.082,
           "checksum": 3000000.0,
           "correct": 1,
           "returncode": 0
@@ -188,7 +188,7 @@
           "scenario": 2,
           "K": 1,
           "n": 1000000,
-          "time_ms": 12.829,
+          "time_ms": 13.47,
           "checksum": 3000000.0,
           "correct": 1,
           "returncode": 0
@@ -198,7 +198,7 @@
           "scenario": 3,
           "K": 1,
           "n": 1000000,
-          "time_ms": 3.729,
+          "time_ms": 3.658,
           "checksum": 3000000.0,
           "correct": 1,
           "returncode": 0
@@ -223,21 +223,21 @@
           "program": "c1_naive",
           "N": 129,
           "d": 4,
-          "time_ms": 0.195,
+          "time_ms": 0.209,
           "checksum": 290.714675
         },
         {
           "program": "c1_naive",
           "N": 257,
           "d": 8,
-          "time_ms": 0.238,
+          "time_ms": 0.228,
           "checksum": 1730.386294
         },
         {
           "program": "c1_naive",
           "N": 2048,
           "d": 64,
-          "time_ms": 12.44,
+          "time_ms": 12.47,
           "checksum": 623032.963445,
           "returncode": 0
         }
@@ -252,28 +252,28 @@
           "program": "c2_tiled",
           "N": 8,
           "d": 4,
-          "time_ms": 0.196,
+          "time_ms": 0.217,
           "checksum": 7.914693
         },
         {
           "program": "c2_tiled",
           "N": 129,
           "d": 4,
-          "time_ms": 0.678,
+          "time_ms": 0.686,
           "checksum": 290.714675
         },
         {
           "program": "c2_tiled",
           "N": 257,
           "d": 8,
-          "time_ms": 2.153,
+          "time_ms": 2.157,
           "checksum": 1730.386294
         },
         {
           "program": "c2_tiled",
           "N": 2048,
           "d": 64,
-          "time_ms": 113.276,
+          "time_ms": 113.369,
           "checksum": 623032.963445,
           "returncode": 0
         }
@@ -288,28 +288,28 @@
           "program": "c3_cublas",
           "N": 8,
           "d": 4,
-          "time_ms": 0.259,
+          "time_ms": 0.033,
           "checksum": 7.914693
         },
         {
           "program": "c3_cublas",
           "N": 129,
           "d": 4,
-          "time_ms": 13.044,
+          "time_ms": 0.172,
           "checksum": 290.714675
         },
         {
           "program": "c3_cublas",
           "N": 257,
           "d": 8,
-          "time_ms": 13.608,
+          "time_ms": 0.184,
           "checksum": 1730.386294
         },
         {
           "program": "c3_cublas",
           "N": 2048,
           "d": 64,
-          "time_ms": 17.776,
+          "time_ms": 5.997,
           "checksum": 623032.963445,
           "returncode": 0
         }
